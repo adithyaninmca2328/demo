@@ -1,4 +1,8 @@
 wp-config.php
 wp-content/uploads
 wp-content/cache
+<<<<<<< HEAD
 .htaccess
+=======
+.htaccess
+>>>>>>> 3778e0ab4252d2bb764d1b6ac9803477e55908fd
